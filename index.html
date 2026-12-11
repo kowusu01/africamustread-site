@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Africa Must Read</title>
+  <meta name="description" content="Africa Must Read is a 501(c)(3) nonprofit encouraging reading across Africa. Reading leads to discovery of world, community, and self.">
+  <link rel="icon" href="amr-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --earth: #1E1410;
+      --gold: #F2B33D;
+      --ivory: #F6EBD9;
+      --ivory-light: #FBF4E8;
+      --text-soft: rgba(246, 235, 217, 0.78);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      display: flex;
+      flex-direction: column;
+      background: var(--earth);
+      color: var(--ivory);
+      font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      padding: 28px 24px;
+      border-bottom: 1px solid rgba(246, 235, 217, 0.08);
+    }
+    header .wrap { max-width: 1000px; margin: 0 auto; }
+    .wordmark {
+      font-family: "EB Garamond", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--ivory);
+      text-decoration: none;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 64px 24px 80px;
+    }
+    .logo {
+      width: min(300px, 70vw);
+      height: auto;
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-family: "EB Garamond", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .tagline {
+      font-size: 1.15rem;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+    .mission {
+      max-width: 34rem;
+      color: var(--ivory);
+      margin: 20px auto 20px;
+    }
+    .line {
+      font-family: "EB Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--gold);
+      margin-bottom: 48px;
+    }
+    .contact {
+      display: inline-block;
+      padding: 14px 32px;
+      background: var(--gold);
+      color: var(--earth);
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    .contact:hover, .contact:focus-visible { background: #F6C463; }
+    .contact:focus-visible { outline: 2px solid var(--ivory); outline-offset: 3px; }
+    footer {
+      background: var(--ivory);
+      color: var(--earth);
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    footer p + p { margin-top: 6px; }
+    footer a { color: var(--earth); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="wordmark" href="/">AfricaMustRead</a>
+    </div>
+  </header>
+
+  <main>
+    <img class="logo" src="amr-logo.png" alt="Africa Must Read logo: the Sankofa bird with an open book">
+    <h1>Africa Must Read</h1>
+    <p class="tagline">Go back, rediscover, and reclaim your story.</p>
+    <p class="mission">Africa Must Read is a nonprofit that promotes reading and literacy across Africa.</p>
+    <p class="line">Reading leads to discovery of world, community, and self.</p>
+    <a class="contact" href="mailto:secretary@africamustread.org">Contact us</a>
+  </main>
+
+  <footer>
+    <p>Africa Must Read is a 501(c)(3) tax-exempt organization, EIN 43-2173522.</p>
+    <p><a href="mailto:secretary@africamustread.org">secretary@africamustread.org</a> &middot; &copy; 2026 Africa Must Read</p>
+  </footer>
+</body>
+</html>
